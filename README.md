@@ -1,6 +1,6 @@
 # Kanban Project
 
-This repository contains a modern, slick, and professional Kanban board application.
+This repository contains a modern, slick, and professional Kanban board application built using an agent - Google Gemma 3 Flash.
 
 ## Overview
 
