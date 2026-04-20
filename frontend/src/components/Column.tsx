@@ -39,7 +39,7 @@ export const Column: React.FC<ColumnProps> = ({
   };
 
   return (
-    <div className={styles.column}>
+    <div className={styles.column} aria-label={`${column.title} column`}>
       <div className={styles.columnHeader}>
         {isEditing ? (
           <input
